@@ -29,6 +29,7 @@ birthday_dict = {(data_row["month"],data_row["day"]): data_row for (index, data_
 if birthdate in birthday_dict:
     celebrant = birthday_dict[birthdate]
     file = f"letter_list/letter_{random.randint(1,3)}.txt"
+    # to get the letters, ensure it's  in a file
     with open(file) as letter_file:
         content = letter_file.read()
         content = content.replace("[NAME]",celebrant["name"])
